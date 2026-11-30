@@ -10,5 +10,4 @@ export const media: { src: string; type: string }[] = [
   { src: "/gallery/VID-20261127-1115.mp4", type: "video" },
   { src: "/gallery/IMG-20261113-WA0012.jpg", type: "image" },
   { src: "/gallery/VID-20261113-WA0013.mp4", type: "video" },
-  { src: "/gallery/VID-20261116-WA0008.mp4", type: "video" },
 ];
