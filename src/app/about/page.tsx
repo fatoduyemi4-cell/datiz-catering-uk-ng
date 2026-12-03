@@ -28,7 +28,7 @@ export default function AboutPage() {
         </div>
       </section>
       <footer className="border-t border-datiz-gold/20 px-6 py-12 text-center">
-        <p className="mb-2 font-serif text-3xl text-datiz-gold">DATIŽ</p>
+        <img src="/brand/logo-full.png" alt="DATIZ" className="mx-auto mb-5 h-28 w-auto" />
         <p className="text-sm text-datiz-ivory/60">United Kingdom • Nigeria • Europe • The Americas | Open: 9:00 AM – 6:00 PM</p>
         <p className="mt-1 text-sm text-datiz-gold">+44 7738 884720</p>
         <Socials />
@@ -36,4 +36,5 @@ export default function AboutPage() {
     </main>
   );
 }
+
 

@@ -7,8 +7,7 @@ const label = (n: number) => roman[n] ?? String(n + 1);
 function Back() {
   return (
     <div className="menu-back">
-      <span className="menu-monogram">D</span>
-      <span className="menu-back-name">DATIŽ</span>
+      <img src="/brand/logo-full.png" alt="DATIZ" className="menu-back-logo" draggable={false} />
       <span className="menu-back-orn"><i></i><b>◆</b><i></i></span>
       <span className="menu-back-sub">Catering Menu</span>
       <span className="menu-spine-r"></span>

@@ -18,8 +18,7 @@ export default function Navbar() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-datiz-gold/20 bg-datiz-teal/95 backdrop-blur">
         <nav className="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-6 py-4 lg:grid-cols-[1fr_auto_1fr]">
           <Link href="/" className="flex items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center rounded-full border border-datiz-gold font-serif text-xl text-datiz-gold">D</span>
-            <span className="font-serif text-2xl tracking-wide text-datiz-gold">DATIŽ</span>
+            <img src="/brand/logo-horizontal.png" alt="DATIZ home" className="h-12 w-auto md:h-14" />
           </Link>
           <ul className="hidden items-center gap-10 text-sm uppercase tracking-widest lg:flex">
             {links.map((l) => (<li key={l.href}><Link href={l.href} className={linkClass(l.href)}>{l.label}</Link></li>))}
