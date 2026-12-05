@@ -16,9 +16,9 @@ export default function Navbar() {
     <>
       {open && (<button aria-label="Close menu" onClick={() => setOpen(false)} className="fixed inset-0 z-40 cursor-default bg-black/30 lg:hidden"></button>)}
       <header className="fixed inset-x-0 top-0 z-50 border-b border-datiz-gold/20 bg-datiz-teal/95 backdrop-blur">
-        <nav className="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-6 py-4 lg:grid-cols-[1fr_auto_1fr]">
+        <nav className="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-6 py-1.5 lg:grid-cols-[1fr_auto_1fr]">
           <Link href="/" className="flex items-center gap-3">
-            <img src="/brand/logo-horizontal.png" alt="DATIZ home" className="h-12 w-auto md:h-14" />
+            <img src="/brand/logo-horizontal.png" alt="DATIZ home" className="h-10 w-auto md:h-11" />
           </Link>
           <ul className="hidden items-center gap-10 text-sm uppercase tracking-widest lg:flex">
             {links.map((l) => (<li key={l.href}><Link href={l.href} className={linkClass(l.href)}>{l.label}</Link></li>))}
@@ -32,6 +32,7 @@ export default function Navbar() {
     </>
   );
 }
+
 
 
 

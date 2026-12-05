@@ -12,7 +12,7 @@ export default function Home() {
       <section className="relative min-h-[max(100vh,840px)] bg-datiz-teal bg-cover md:min-h-[max(100vh,720px)]" style={{ backgroundImage: "linear-gradient(rgba(8,43,30,0.35), rgba(8,43,30,0.6)), url(/hero.jpg)", backgroundPosition: "55.5% 41%" }}>
         <div className="absolute left-[55.5%] top-[41%] -translate-x-1/2 -translate-y-1/2 text-center">
           <p className="hero-rise hero-d1 mb-1 font-serif text-2xl italic text-datiz-teal md:text-4xl">Welcome to</p>
-          <h1 className="hero-name hero-d2 text-5xl font-semibold uppercase tracking-[0.12em] text-datiz-gold-dark md:text-7xl">DATIŽ</h1>
+          <h1 className="hero-name hero-d2 text-5xl font-semibold uppercase tracking-[0.12em] text-datiz-gold-dark md:text-7xl">DATIŹ</h1>
         </div>
         <div className="absolute inset-x-0 bottom-0 px-6 pb-12 text-center md:pb-16">
           <div className="hero-line hero-d3 mx-auto mb-6 h-px w-24 bg-datiz-gold/70"></div>
@@ -53,6 +53,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 

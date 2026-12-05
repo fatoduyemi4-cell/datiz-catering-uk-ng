@@ -14,7 +14,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "DATIŽ | Premium Event Planning & Catering",
+  title: "DATIŹ | Premium Event Planning & Catering",
   description: "Event planning, decoration, catering & canapé business for all occasions in the UK and Nigeria.",
 };
 

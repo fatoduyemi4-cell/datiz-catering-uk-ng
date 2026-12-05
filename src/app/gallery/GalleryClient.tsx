@@ -24,7 +24,7 @@ export default function GalleryClient() {
           <div key={m.src} className="film-tile" style={{ animationDelay: i * 120 + "ms" }} onMouseEnter={enter} onMouseLeave={leave}>
             <button onClick={() => setOpen(start + i)} className="film-card" aria-label={m.type === "video" ? "Play video" : "View photo"}>
               <span className="film-media">
-                {m.type === "video" ? (<video src={m.src} muted loop playsInline preload="metadata"></video>) : (<img src={m.src} alt="DATIŽ event" loading="lazy" className="film-ken" style={{ animationDuration: 9 + (i % 3) * 2 + "s" }} />)}
+                {m.type === "video" ? (<video src={m.src} muted loop playsInline preload="metadata"></video>) : (<img src={m.src} alt="DATIŹ event" loading="lazy" className="film-ken" style={{ animationDuration: 9 + (i % 3) * 2 + "s" }} />)}
               </span>
               <span className="film-vignette"></span>
               {m.type === "video" && (<span className="film-play"><span>▶</span></span>)}
@@ -46,7 +46,7 @@ export default function GalleryClient() {
           <button onClick={() => setOpen(null)} aria-label="Close" className="absolute right-5 top-4 text-4xl text-datiz-gold">×</button>
           <button onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label="Previous" className="absolute left-3 text-5xl text-datiz-gold md:left-8">‹</button>
           <div key={open} onClick={(e) => e.stopPropagation()} className="film-pop max-h-full max-w-5xl">
-            {media[open].type === "video" ? (<video src={media[open].src} controls autoPlay playsInline className="max-h-[80vh] max-w-full"></video>) : (<img src={media[open].src} alt="DATIŽ event" className="max-h-[80vh] max-w-full object-contain" />)}
+            {media[open].type === "video" ? (<video src={media[open].src} controls autoPlay playsInline className="max-h-[80vh] max-w-full"></video>) : (<img src={media[open].src} alt="DATIŹ event" className="max-h-[80vh] max-w-full object-contain" />)}
           </div>
           <button onClick={(e) => { e.stopPropagation(); step(1); }} aria-label="Next" className="absolute right-3 text-5xl text-datiz-gold md:right-8">›</button>
           <p className="absolute bottom-4 text-sm tracking-widest text-datiz-ivory/70">{open + 1} / {media.length}</p>
@@ -55,3 +55,4 @@ export default function GalleryClient() {
     </div>
   );
 }
+

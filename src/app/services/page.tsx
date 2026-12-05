@@ -2,7 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import Socials from "@/components/Socials";
-export const metadata = { title: "Event Planning Services | DATIŽ", description: "Full and partial event planning, on-the-day coordination, venue and supplier sourcing and event styling for weddings, birthdays, corporate events and more." };
+export const metadata = { title: "Event Planning Services | DATIŹ", description: "Full and partial event planning, on-the-day coordination, venue and supplier sourcing and event styling for weddings, birthdays, corporate events and more." };
 const events = ["Weddings and pre-wedding celebrations including engagement parties and bridal showers", "Children’s and adults’ birthday parties", "Christenings, naming ceremonies and baby showers", "Anniversaries, graduations, retirement parties and family gatherings", "Destination parties and celebrations", "Corporate events including conferences, awards dinners and product launches", "Book launches", "Funerals, wakes and memorial gatherings"];
 const help = [{ t: "Full event planning", d: "Planning and coordination from the first idea through to the day itself" }, { t: "Partial event planning", d: "Support with specific details when you’ve already started planning" }, { t: "On-the-day coordination", d: "Managing suppliers, setup and timings so you can focus on your guests" }, { t: "Venue and supplier sourcing", d: "Finding venues, caterers, florists and entertainment that suit your event and budget" }, { t: "Event styling", d: "Bringing together the theme, décor and layout" }];
 const Orn = () => (<div className="mx-auto mt-6 flex items-center justify-center gap-4 text-datiz-gold"><span className="h-px w-16 bg-datiz-gold/60"></span><span className="text-xs">◆</span><span className="h-px w-16 bg-datiz-gold/60"></span></div>);
@@ -50,6 +50,7 @@ export default function ServicesPage() {
     </main>
   );
 }
+
 
 
 

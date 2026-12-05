@@ -61,7 +61,7 @@ export default function MenuBook() {
             {menuPages.map((src, i) => (
               <div key={src} className={"menu-leaf" + (i < index ? " flipped" : "")} style={{ zIndex: i < index ? 100 + i : total - i }}>
                 <div className="menu-face menu-front">
-                  <img src={src} alt={"DATIŽ catering menu, page " + (i + 1)} draggable={false} />
+                  <img src={src} alt={"DATIŹ catering menu, page " + (i + 1)} draggable={false} />
                   <span className="menu-frame"></span>
                   <span className="menu-frame-in"></span>
                   <span className="menu-corner tl"></span>
@@ -86,10 +86,11 @@ export default function MenuBook() {
         <div className="menu-zoom fixed inset-0 z-[70] overflow-auto bg-black/90" onClick={() => setZoom(false)}>
           <button aria-label="Close" onClick={() => setZoom(false)} className="fixed right-5 top-4 z-[71] text-4xl text-datiz-gold">×</button>
           <div className="min-h-full p-4 pt-16">
-            <img src={menuPages[index]} alt={"DATIŽ catering menu, page " + (index + 1)} onClick={(e) => e.stopPropagation()} style={{ width: "max(100%, min(1100px, 170vw))", maxWidth: "none" }} className="mx-auto block h-auto" />
+            <img src={menuPages[index]} alt={"DATIŹ catering menu, page " + (index + 1)} onClick={(e) => e.stopPropagation()} style={{ width: "max(100%, min(1100px, 170vw))", maxWidth: "none" }} className="mx-auto block h-auto" />
           </div>
         </div>
       )}
     </div>
   );
 }
+

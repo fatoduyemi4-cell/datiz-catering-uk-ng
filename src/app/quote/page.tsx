@@ -14,7 +14,7 @@ export default function QuotePage() {
     const data = Object.fromEntries(new FormData(form).entries());
     try {
       if (data.website) { setStatus("sent"); form.reset(); setEventDate(""); return; }
-      const res = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...data, access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY, subject: "New DATIŽ quote request: " + data.event_type + " - " + data.name, from_name: "DATIŽ Website" }) });
+      const res = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...data, access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY, subject: "New DATIŹ quote request: " + data.event_type + " - " + data.name, from_name: "DATIŹ Website" }) });
       const result = await res.json();
       if (!res.ok || !result.success) throw new Error("Failed");
       setStatus("sent");
@@ -56,3 +56,4 @@ export default function QuotePage() {
     </main>
   );
 }
+

@@ -3,7 +3,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 import Socials from "@/components/Socials";
 import MenuBook from "./MenuBook";
 import { menuPages } from "./menu-pages";
-export const metadata = { title: "Catering Menu | DATIŽ", description: "The DATIŽ catering menu: rice, stews, soups, proteins, small chops and more." };
+export const metadata = { title: "Catering Menu | DATIŹ", description: "The DATIŹ catering menu: rice, stews, soups, proteins, small chops and more." };
 export default function MenuPage() {
   return (
     <main className="min-h-screen bg-datiz-teal text-datiz-ivory">
@@ -25,4 +25,5 @@ export default function MenuPage() {
     </main>
   );
 }
+
 
