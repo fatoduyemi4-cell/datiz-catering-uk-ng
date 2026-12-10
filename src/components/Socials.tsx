@@ -9,7 +9,8 @@ const icons: Record<string, React.ReactNode> = {
 export default function Socials() {
   return (
     <div className="mt-6 flex items-center justify-center gap-3">
-      {socials.map((s) => (<a key={s.name} href={s.url || "#"} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name} className="flex h-11 w-11 items-center justify-center rounded-full border border-datiz-gold/50 text-datiz-gold transition-colors duration-300 hover:bg-datiz-gold hover:text-datiz-teal">{icons[s.name]}</a>))}
+      {socials.filter((s) => s.url).map((s) => (<a key={s.name} href={s.url || "#"} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name} className="flex h-11 w-11 items-center justify-center rounded-full border border-datiz-gold/50 text-datiz-gold transition-colors duration-300 hover:bg-datiz-gold hover:text-datiz-teal">{icons[s.name]}</a>))}
     </div>
   );
 }
+
